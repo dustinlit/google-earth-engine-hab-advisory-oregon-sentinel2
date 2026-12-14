@@ -77,7 +77,7 @@ The European Space Agencies (ESA) Multispectral Instrument (MSI) sensors aboard 
 For this study, the Two-Band Difference Algorithm (2BDA) was selected because of its compatibility with Sentinel-2 imagery and its capability to estimate chlorophyll-a concentrations. However, the presence of sediment, dissolved organic matter, and surface scum may influence water reflectance, potentially affecting the spectral characteristics used to calculate the 2BDA algorithm. Johansen et al. (2024) demonstrated that most empirically based remote sensing algorithms fell into only a few general algorithm formulas, including the following: Normalized Difference Chlorophyll Index (NDCI), Two-Band Difference Algorithm (2BDA), Three-Band Difference Algorithm (3BDA), and the Chlorophyll Index/Maximum Chlorophyll Index (CI/MCI). They further found that the ratio version of the 2BDA (Equation 1) was consistently among the top performers in chlorophyll-a estimation. More recently, in a review of 122 studies, Goodrich et al. (2026) identified the B5/B4 ratio as the most used algorithm to evaluate Sentinel-2 imagery for chlorophyll-a monitoring, appearing in 39 studies. This demonstrates the established use of the red-edge-to-red band ratio for satellite-based water quality monitoring.
 
 <p align="center">
-  <img src="Images/equation1.jpg" alt="Equation 1" width="533">
+  <img src="Images/equation1.jpg" alt="Equation 1" width="733">
 </p>
 
 # Methodology
@@ -89,13 +89,13 @@ Five waterbodies distributed throughout the state of Oregon were selected for an
 **Figure 1.** *Map of five Oregon waterbodies selected for study*
 
 <p align="center">
-  <img src="Images/image1.jpg" alt="Image 1" width="533">
+  <img src="Images/image1.jpg" alt="Image 1" width="733">
 </p>
 
 **Table 1.** *Summary of characteristics of selected Oregon waterbodies*
 
 <p align="center">
-  <img src="Images/table1.jpg" alt="Table 1" width="533">
+  <img src="Images/table1.jpg" alt="Table 1" width="633">
 </p>
 
 ## Historical HAB Advisory Reference Data
@@ -105,7 +105,7 @@ The Oregon Health Authority (OHA) tracks the current and historical HAB advisory
 **Figure 2.** *HAB advisory periods for selected waterbodies.* Source: Oregon Health Authority (OHA), *Recreational CyanoHAB Advisory Archive.*
 
 <p align="center">
-  <img src="Images/image2.png" alt="Image 2" width="624">
+  <img src="Images/image2.png" alt="Image 2" width="824">
 </p>
 
 ## Observation Period
@@ -159,7 +159,7 @@ A Random Forest classifier from the Scikit-learn library was implemented in a py
 **Table 5.** *Parameters for random forest model used in analysis*
 
 <p align="center">
-  <img src="Images/table5.jpg" alt="Table 5" width="600">
+  <img src="Images/table5.jpg" alt="Table 5" width="800">
 </p>
 
 ## Model Evaluation
@@ -211,7 +211,7 @@ The model performed moderately well when predicting advisory conditions for Uppe
 **Figure 5.** *Comparison of actual v. predicted HAB advisory periods for Upper Klamath Lake and Willow Creek Reservoir*
 
 <p align="center">
-  <img src="Images/image5.jpg" alt="Image 5" width="624">
+  <img src="Images/image5.jpg" alt="Image 5" width="824">
 </p>
 
 While the model performed relatively well at Upper Klamath Lake and Willow Creek Reservoir, the model had greater difficulty predicting advisory conditions in the remaining three waterbodies that fell outside their established pattern (Figure 6). Each presented different challenges. At Cullaby Lake, cloud cover contamination may have limited the number of usable observations late in the season, resulting in very few positive advisory events. Odell Lake experienced a short advisory period of about two weeks, providing a short window to capture bloom activities. Lake Billy Chinook had a reasonable number of observations, but the advisory occurred early in the season, a different pattern from the other waterbodies.
@@ -269,11 +269,11 @@ Figure 11 displays the biweekly progression of the 2BDA index at Upper Klamath L
 **Figure 11.** *Biweekly Spatial Distribution of the Two-Band Difference Algorithm (2BDA) Index and HAB Advisory Predictions for Upper Klamath Lake, Oregon, June–October 2025.*
 
 <p align="center">
-  <img src="Images/image11.jpg" alt="Image 11" width="624">
+  <img src="Images/image11.jpg" alt="Image 11" width="824">
 </p>
 
 <p align="center">
-  <img src="Images/image12.jpg" alt="Image 12" width="624">
+  <img src="Images/image12.jpg" alt="Image 12" width="824">
 </p>
 
 # Discussion and Conclusions
