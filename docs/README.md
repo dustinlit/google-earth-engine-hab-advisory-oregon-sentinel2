@@ -3,7 +3,7 @@
 ![Status: Completed](https://img.shields.io/badge/Status-Completed-success)
 [![View Report](https://img.shields.io/badge/View-Full%20Report-blue?style=for-the-badge&logo=github)](https://dustinlit.github.io/google-earth-engine-hab-advisory-oregon-sentinel2/)
 [![Repository](https://img.shields.io/badge/GitHub-Repo-black?style=for-the-badge&logo=github)](https://github.com/dustinlit/google-earth-engine-hab-advisory-oregon-sentinel2)
-[![Main Portfolio](https://img.shields.io/badge/Main-Portfolio-0078D4?style=for-the-badge&logo=github)](https://github.com/dustinlit)
+[![Main Portfolio](https://img.shields.io/badge/Main-Portfolio-orange?style=for-the-badge&logo=github)](https://github.com/dustinlit)
 
 **Author:** Dustin Littlefield  
 **Portfolio:** https://github.com/dustinlit  
