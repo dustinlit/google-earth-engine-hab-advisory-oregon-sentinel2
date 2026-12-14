@@ -159,7 +159,7 @@ A Random Forest classifier from the Scikit-learn library was implemented in a py
 **Table 5.** *Parameters for random forest model used in analysis*
 
 <p align="center">
-  <img src="Images/table5.jpg" alt="Table 5" width="800">
+  <img src="Images/table5.jpg" alt="Table 5" width="600">
 </p>
 
 ## Model Evaluation
@@ -229,7 +229,7 @@ Temporal patterns in the 2BDA statistics varied between waterbodies (Figure 7). 
 **Figure 7.** *Biweekly mean, SD, and 95th percentile 2BDA index trends for Upper Klamath Lake (06/02/2025 – 11/01/2025) and Willow Creek Reservoir (06/02/2024 – 11/01/2024)*
 
 <p align="center">
-  <img src="Images/image7.jpg" alt="Image 7" width="624">
+  <img src="Images/image7.jpg" alt="Image 7" width="824">
 </p>
 
 Percent pixel bloom coverage exhibits less consistent temporal patterns (Figure 8). Although Upper Klamath Lake shows a steady increase consistent with bloom development and spread, Willow Creek Reservoir fails to show a meaningful pattern. This suggests that this metric may not translate well between waterbodies and has limited predictive potential.
@@ -358,6 +358,9 @@ Warren, M. A., Simis, S. G. H., Martinez-Vicente, V., Poser, K., Bresciani, M., 
 
 Whitman, P., Schaeffer, B., Salls, W., Coffer, M., Mishra, S., Seegers, B., Loftin, K. A., Stumpf, R., & Werdell, P. J. (2022). A validation of satellite derived cyanobacteria detections with state reported events and recreation advisories across U.S. lakes. *Harmful Algae, 115*, Article 102191. https://doi.org/10.1016/j.hal.2022.102191
 
-# Appendix A
+# Appendix A - Code
 
 **GEE Image Acquisition and Processing Code:** https://code.earthengine.google.com/71ef54a086029ace1831fee53831566a?accept_repo=users%2Fdustinlit%2FTerm_Project
+
+
+**Python Jupyter Notebook Code for Modeling and Visualization:** [https://github.com/dustinlit/google-earth-engine-hab-advisory-oregon-sentinel2](https://github.com/dustinlit/google-earth-engine-hab-advisory-oregon-sentinel2)
