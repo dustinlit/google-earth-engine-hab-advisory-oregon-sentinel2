@@ -1,0 +1,41 @@
+﻿ID,Waterbody,Split,Start_Date,End_Date,Advisory_Status,Shapefile_Adress
+1,Cullaby Lake,Training,6/1/2018,8/13/2018,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Cullaby_Lake
+2,Cullaby Lake,Training,8/21/2018,9/14/2018,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Cullaby_Lake
+3,Cullaby Lake,Training,6/1/2019,7/12/2019,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Cullaby_Lake
+4,Cullaby Lake,Training,7/19/2019,10/3/2019,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Cullaby_Lake
+5,Cullaby Lake,Training,6/1/2020,10/31/2020,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Cullaby_Lake
+6,Cullaby Lake,Test,6/1/2023,8/7/2023,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Cullaby_Lake
+7,Cullaby Lake,Test,8/14/2023,8/21/2023,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Cullaby_Lake
+8,Lake Billy Chinook,Training,6/1/2017,6/23/2017,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+9,Lake Billy Chinook,Training,6/30/2017,9/8/2017,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+10,Lake Billy Chinook,Training,9/16/2017,10/31/2017,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+11,Lake Billy Chinook,Training,6/1/2018,6/15/2018,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+12,Lake Billy Chinook,Training,6/22/2018,7/19/2018,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+13,Lake Billy Chinook,Training,7/26/2018,10/31/2018,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+14,Lake Billy Chinook,Training,6/1/2019,10/31/2019,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+15,Lake Billy Chinook,Test,6/18/2025,7/1/2025,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+16,Lake Billy Chinook,Test,7/7/2025,10/31/2025,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Lake_Billy_Chinook
+17,Odell Lake,Training,6/1/2019,7/23/2019,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+18,Odell Lake,Training,8/2/2019,8/14/2019,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+19,Odell Lake,Training,8/21/2019,10/31/2019,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+20,Odell Lake,Training,6/1/2020,7/14/2020,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+21,Odell Lake,Training,7/22/2020,8/10/2020,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+22,Odell Lake,Training,8/17/2020,10/31/2020,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+23,Odell Lake,Training,6/1/2021,10/31/2021,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+24,Odell Lake,Test,6/1/2025,8/7/2025,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+25,Odell Lake,Test,8/14/2025,8/26/2025,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+26,Odell Lake,Test,9/5/2025,10/31/2025,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Odell_Lake
+27,Upper Klamath Lake,Training,6/1/2022,6/23/2022,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Upper_Klamath_Lake
+28,Upper Klamath Lake,Training,7/1/2022,10/31/2022,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Upper_Klamath_Lake
+29,Upper Klamath Lake,Training,6/1/2023,7/18/2023,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Upper_Klamath_Lake
+30,Upper Klamath Lake,Training,7/25/2023,10/31/2023,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Upper_Klamath_Lake
+31,Upper Klamath Lake,Training,6/1/2024,10/31/2024,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Upper_Klamath_Lake
+32,Upper Klamath Lake,Test,6/1/2025,7/15/2025,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Upper_Klamath_Lake
+33,Upper Klamath Lake,Test,7/24/2025,10/31/2025,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Upper_Klamath_Lake
+34,Willow Creek Reservoir,Training,6/1/2020,8/26/2020,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Willow_Creek_Reservoir
+35,Willow Creek Reservoir,Training,9/3/2020,10/31/2020,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Willow_Creek_Reservoir
+36,Willow Creek Reservoir,Training,6/1/2021,10/31/2021,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Willow_Creek_Reservoir
+37,Willow Creek Reservoir,Training,6/1/2023,9/10/2023,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Willow_Creek_Reservoir
+38,Willow Creek Reservoir,Training,9/19/2023,10/31/2023,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Willow_Creek_Reservoir
+39,Willow Creek Reservoir,Test,6/1/2024,8/12/2024,0,projects/delta-basis-510919-q4/assets/project_shapefiles/Willow_Creek_Reservoir
+40,Willow Creek Reservoir,Test,8/19/2024,10/31/2024,1,projects/delta-basis-510919-q4/assets/project_shapefiles/Willow_Creek_Reservoir
