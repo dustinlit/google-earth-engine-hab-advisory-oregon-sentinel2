@@ -175,7 +175,7 @@ A total of 1441 observations were analyzed. The five sites showed a large variat
 **Table 6.** *Distribution of training and test samples by waterbody, including positive advisory dates and total sample counts.*
 
 <p align="center">
-  <img src="Images/table6.jpg" alt="Table 6" width="533">
+  <img src="Images/table6.jpg" alt="Table 6" width="733">
 </p>
 
 ## Random Forest Model Evaluation
@@ -219,7 +219,7 @@ While the model performed relatively well at Upper Klamath Lake and Willow Creek
 **Figure 6.** *Additional comparisons of actual v. predicted HAB advisory periods*
 
 <p align="center">
-  <img src="Images/image6.jpg" alt="Image 6" width="624">
+  <img src="Images/image6.jpg" alt="Image 6" width="824">
 </p>
 
 ## 2BDA Feature Analysis
@@ -237,7 +237,7 @@ Percent pixel bloom coverage exhibits less consistent temporal patterns (Figure 
 **Figure 8.** *Biweekly pixel bloom coverage percent trends for Upper Klamath Lake (06/02/2025 – 11/01/2025) and Willow Creek Reservoir (06/02/2024 – 11/01/2024)*
 
 <p align="center">
-  <img src="Images/image8.jpg" alt="Image 8" width="624">
+  <img src="Images/image8.jpg" alt="Image 8" width="824">
 </p>
 
 ## Spatial and Temporal Patterns
@@ -249,7 +249,7 @@ Due to the size difference between Upper Klamath Lake and Willow Creek Reservoir
 **Figure 9.** *(a) 2022 National Agriculture Imagery Program (NAIP) imagery showing the study area and waterbody boundary. Comparison of (b) minimum and (c) maximum retained mean 2BDA index values at Willow Creek Reservoir (June 2, 2024, and September 15, 2024, respectively).*
 
 <p align="center">
-  <img src="Images/image9.jpg" alt="Image 9" width="667">
+  <img src="Images/image9.jpg" alt="Image 9" width="824">
 </p>
 
 ### Upper Klamath Lake
@@ -259,7 +259,7 @@ Upper Klamath Lake reaches its peak mean 2BDA at 2.974 on August 25, 2025, rough
 **Figure 10.** *(a) 2022 National Agriculture Imagery Program (NAIP) imagery showing the study area and waterbody boundary. Comparison of (b) minimum and (c) maximum retained mean 2BDA index values at Upper Klamath Lake (June 2, 2025, and August 25, 2025, respectively).*
 
 <p align="center">
-  <img src="Images/image10.jpg" alt="Image 10" width="667">
+  <img src="Images/image10.jpg" alt="Image 10" width="824">
 </p>
 
 ### Temporal and Spatial Patterns of 2BDA Responses at Upper Klamath Lake
